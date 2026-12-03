@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T00:06:14+01:00",
- "checked": 463,
+ "generated": "2026-12-03T05:22:36+01:00",
+ "checked": 464,
  "products": [
   {
    "url": "https://www.bauhaus.cz/ryobi-aku-retezova-pila-rcs36x3550hi-22983725",
@@ -1055,6 +1055,15 @@
    ],
    "save_pct_shown": null,
    "error": "cena nenalezena"
+  },
+  {
+   "url": "https://www.bauhaus.cz/ryobi-dilensky-stul-skladaci-rwb01-23844825",
+   "name": "ryobi-dilensky-stul-skladaci-rwb01-23844825",
+   "price": null,
+   "original": null,
+   "labels": [],
+   "save_pct_shown": null,
+   "error": "https://www.bauhaus.cz/ryobi-dilensky-stul-skladaci-rwb01-23844825: HTTPSConnectionPool(host='www.bauhaus.cz', port=443): Read timed out. (read timeout=30)"
   },
   {
    "url": "https://www.bauhaus.cz/ryobi-nahradni-nuz-rac404-25275360",
