@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:22:36+01:00",
+ "generated": "2026-12-04T06:39:38+01:00",
  "checked": 464,
  "products": [
   {
@@ -53,6 +53,17 @@
    "error": "cena nenalezena",
    "discount": null,
    "discount_pct": null
+  },
+  {
+   "url": "https://www.bauhaus.cz/ryobi-dilensky-stul-nastavitelny-rwb03-27866210",
+   "name": "Ryobi Dílenský stůl nastavitelný RWB03 60 × 57 × 76–106 cm; nosnost: 100 kg",
+   "price": 2490.0,
+   "original": 3190.0,
+   "labels": [],
+   "save_pct_shown": 21,
+   "error": null,
+   "discount": 700.0,
+   "discount_pct": 21.9
   },
   {
    "url": "https://www.bauhaus.cz/ryobi-elektricka-sekacka-na-travu-rlm15e36h-23111422",
@@ -578,17 +589,6 @@
    "discount_pct": null
   },
   {
-   "url": "https://www.bauhaus.cz/ryobi-one-aku-multifunkcni-naradi-rmt18-1c20gp-34125036",
-   "name": "Ryobi ONE+ Aku multifunkční nářadí RMT18-1C20GP 18 V; 10000–20000 ot./min.",
-   "price": 2390.0,
-   "original": 2490.0,
-   "labels": [],
-   "save_pct_shown": 4,
-   "error": null,
-   "discount": 100.0,
-   "discount_pct": 4.0
-  },
-  {
    "url": "https://www.bauhaus.cz/ryobi-one-aku-ohranovaci-frezka-rtr18-0-30293065",
    "name": "Ryobi ONE+ Aku ohraňovací frézka RTR18-0 20 000/30 000 ot./min.",
    "price": 2347.0,
@@ -653,17 +653,6 @@
    "error": null,
    "discount": 400.0,
    "discount_pct": 11.8
-  },
-  {
-   "url": "https://www.bauhaus.cz/ryobi-one-aku-uhlova-bruska-r18ag-34329537",
-   "name": "Ryobi ONE+ Aku úhlová bruska R18AG 18 V; 7500 ot./min.",
-   "price": 2990.0,
-   "original": 3290.0,
-   "labels": [],
-   "save_pct_shown": 9,
-   "error": null,
-   "discount": 300.0,
-   "discount_pct": 9.1
   },
   {
    "url": "https://www.bauhaus.cz/ryobi-one-aku-vrtaci-sroubovak-rdd18-32480605",
@@ -1055,15 +1044,6 @@
    ],
    "save_pct_shown": null,
    "error": "cena nenalezena"
-  },
-  {
-   "url": "https://www.bauhaus.cz/ryobi-dilensky-stul-skladaci-rwb01-23844825",
-   "name": "ryobi-dilensky-stul-skladaci-rwb01-23844825",
-   "price": null,
-   "original": null,
-   "labels": [],
-   "save_pct_shown": null,
-   "error": "https://www.bauhaus.cz/ryobi-dilensky-stul-skladaci-rwb01-23844825: HTTPSConnectionPool(host='www.bauhaus.cz', port=443): Read timed out. (read timeout=30)"
   },
   {
    "url": "https://www.bauhaus.cz/ryobi-nahradni-nuz-rac404-25275360",
