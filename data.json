@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:27:28+01:00",
+ "generated": "2026-12-11T22:20:50+01:00",
  "checked": 465,
  "products": [
   {
@@ -73,6 +73,19 @@
    "labels": [
     "Doprodej",
     "Pouze online"
+   ],
+   "save_pct_shown": null,
+   "error": null,
+   "discount": null,
+   "discount_pct": null
+  },
+  {
+   "url": "https://www.bauhaus.cz/ryobi-elektricke-nuzky-na-zivy-plot-rht5150-25626597",
+   "name": "Ryobi Elektrické nůžky na živý plot RHT5150 500 W; 1500 km./min; délka střihu: 50 cm",
+   "price": 1750.0,
+   "original": null,
+   "labels": [
+    "Doprodej"
    ],
    "save_pct_shown": null,
    "error": null,
@@ -653,6 +666,19 @@
    "error": null,
    "discount": 400.0,
    "discount_pct": 11.8
+  },
+  {
+   "url": "https://www.bauhaus.cz/ryobi-one-aku-snehova-freza-ry18st25a-0-31266839",
+   "name": "Ryobi ONE+ Aku sněhová fréza RY18ST25A-0 18 V; Li-Ion; bez AKU",
+   "price": 4500.0,
+   "original": 4890.0,
+   "labels": [
+    "Doprodej"
+   ],
+   "save_pct_shown": 7,
+   "error": null,
+   "discount": 390.0,
+   "discount_pct": 8.0
   },
   {
    "url": "https://www.bauhaus.cz/ryobi-one-aku-vrtaci-sroubovak-rdd18-32480605",
